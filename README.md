@@ -1,29 +1,24 @@
-
-<div align="center">
+ <div align="center">
 
 # VAIBHAV AHLUWALIA
 
-**`Software Developer` · `Full Stack Engineer` · `AI/ML Engineer`**
+**`AI & Software Engineer` · `Full Stack Developer` · `LLM Engineer`**
+
+Building intelligent applications, scalable backends and useful software.
 
 [Portfolio](https://vaibhav-ahluwalia.vercel.app/) · [GitHub](https://github.com/ViBH2204)
 
 </div>
 
 <table>
-<tr>
-
-</td>
-<td width="50%" align="center" valign="middle">
-
-<img src="./info-card.svg" width="100%" alt="Neofetch developer information card" />
-
-</td>  
-<td width="50%" align="center" valign="middle">
-
-<img src="./ascii-portrait.svg" width="100%" alt="Animated ASCII portrait" />
-
-
-</tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="./info-card.svg" width="100%" alt="Developer information card" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="./ascii-portrait.svg" width="100%" alt="Animated ASCII portrait" />
+    </td>
+  </tr>
 </table>
 
 ---
@@ -35,16 +30,19 @@ $ whoami
 Vaibhav Ahluwalia
 
 $ role
-Software Developer | Full Stack Developer
+AI & Software Engineer
+
+$ specialization
+LLM Applications | RAG Systems | Backend Engineering
 
 $ current_focus
-Backend Engineering | Full Stack Development | DSA
+Building AI-powered applications and scalable backend systems
 
 $ interests
-Software Engineering, APIs, Databases, Data Analytics
+Generative AI, Software Engineering, Databases, Data Analytics
 
-$ mission
-Build useful products. Write better code. Keep learning.
+$ philosophy
+Build useful products. Write clean code. Keep learning.
 ```
 
 ---
@@ -53,49 +51,94 @@ Build useful products. Write better code. Keep learning.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,nextjs,nodejs,express,mongodb,mysql,git,github,tailwind,vscode&theme=dark" alt="Technologies and development tools" />
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,nextjs,nodejs,express,fastapi,mongodb,postgres,docker,git,github,tailwind,vscode&theme=dark" alt="Technologies and development tools" />
 
 </div>
 
-**Languages:** Python, C++, JavaScript, TypeScript, SQL
+**Languages:** Python · C++ · JavaScript · TypeScript · SQL
 
-**Frontend:** React, Next.js, Tailwind CSS
+**AI / LLM Engineering:** RAG · Text-to-SQL · Embeddings · Hybrid Search · RRF · BGE-M3 · Groq
 
-**Backend:** Node.js, Express.js, REST APIs
+**Vector Databases & AI Infrastructure:** Qdrant · Vector Search · LLM Integration
 
-**Databases & Services:** MongoDB, SQLite, Razorpay, Cloudinary
+**Frontend:** React · Next.js · Tailwind CSS
 
-**Data & Analytics:** Pandas, Matplotlib, Power BI
+**Backend:** FastAPI · Node.js · Express.js · REST APIs
 
-**Tools:** Git, GitHub, VS Code, Vercel, GitHub Actions
+**Databases:** PostgreSQL · MongoDB · SQLite
+
+**Data & Analytics:** Pandas · Matplotlib · Power BI · DAX
+
+**DevOps & Tools:** Docker · Git · GitHub Actions · pytest · VS Code · Vercel
+
+**Integrations:** Razorpay · Cloudinary
 
 ---
 
 ## `> featured_projects`
 
-### 01. SoLevia — Full-Stack E-commerce
+### 01. CiteRAG — AI-Powered Document Intelligence
 
-A full-stack e-commerce application featuring product management, payment integration, database connectivity, and cloud-based image hosting.
+A multi-PDF question-answering application built using Retrieval-Augmented Generation (RAG), enabling users to retrieve relevant information from documents with page-level source citations.
 
-**Tech:** React · Node.js · MongoDB · Razorpay · Cloudinary
+- Hybrid retrieval using dense and sparse search.
+- Reciprocal Rank Fusion (RRF) for combining retrieval results.
+- Vector-based document retrieval and LLM-powered responses.
+- Source-grounded answers with page-level citations.
 
-### 02. PlaylistPilot — Playlist Transfer
+**Tech:** Python · RAG · Qdrant · BGE-M3 · Groq · Docker
 
-A playlist transfer application concept designed to simplify moving playlists between music platforms.
+---
 
-**Tech:** React · TypeScript · Node.js · Music Platform APIs
+### 02. QueryPilot — AI-Powered Data Analytics
 
-### 03. Crypto Analytics Dashboard
+An AI-powered analytics application that translates natural-language questions into SQL queries, allowing users to interact with structured datasets through conversational analytics.
 
-An automated cryptocurrency analytics pipeline with historical price analysis, live market data, and interactive Power BI visualizations.
+- Natural-language-to-SQL generation.
+- Guarded SQL generation and query execution.
+- Database-driven analytics and result processing.
+- LLM-powered interaction with structured data.
 
-**Tech:** Python · SQLite · Power BI · GitHub Actions
+**Tech:** Python · FastAPI · LLMs · SQL · PostgreSQL
 
-### 04. IPL Analytics Dashboard
+---
 
-A cricket analytics project focused on exploring IPL match data, team performance, and season-wise trends through interactive dashboards.
+### 03. SoLevia — Full-Stack E-commerce
 
-**Tech:** Python · Power BI · Data Cleaning · Data Visualization
+A full-stack e-commerce application featuring product management, payment integration, database connectivity and cloud-based image hosting.
+
+- Full-stack application architecture.
+- Payment integration using Razorpay.
+- MongoDB database connectivity.
+- Cloudinary-based image management.
+
+**Tech:** React · Node.js · Express.js · MongoDB · Razorpay · Cloudinary
+
+---
+
+### 04. Crypto Analytics Dashboard
+
+An automated cryptocurrency analytics pipeline with historical price analysis, data processing and interactive Power BI visualizations.
+
+- Cryptocurrency data collection and processing.
+- Historical market analysis using Python.
+- SQLite-based data storage.
+- Automated ETL workflow using GitHub Actions.
+
+**Tech:** Python · SQLite · Pandas · Power BI · GitHub Actions
+
+---
+
+### 05. IPL Analytics Dashboard
+
+A cricket analytics project focused on exploring IPL match data, team performance and season-wise trends through interactive dashboards.
+
+- IPL dataset cleaning and transformation.
+- Team and franchise mapping.
+- Performance analysis using DAX.
+- Interactive Power BI visualizations.
+
+**Tech:** Python · Power BI · DAX · Data Cleaning · Data Visualization
 
 ---
 
@@ -105,33 +148,21 @@ A cricket analytics project focused on exploring IPL match data, team performanc
 
 <img src="./contrib-heatmap.svg" width="100%" alt="GitHub contribution heatmap" />
 
-<br/><br/>
-<!--
-<img src="https://github-readme-stats.vercel.app/api?username=ViBH2204&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39FF14&icon_color=39FF14" width="100%" alt="GitHub statistics" />
-
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViBH2204&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39FF14" width="70%" alt="Most used programming languages" />
--->
 </div>
 
 ---
-<
+
+## `> connect_with_me`
+
 <div align="center">
 
-### `> Let's build something amazing.`
+### `Let's build something amazing.`
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-39FF14?style=for-the-badge&logo=vercel&logoColor=black)](https://vaibhav-ahluwalia.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ViBH2204)
 
 <br/>
-<!--
-<img src="https://komarev.com/ghpvc/?username=ViBH2204&style=flat-square&color=39FF14&label=PROFILE+VISITORS" alt="Profile visitors" />
--->
-<br/><br/>
 
 **`Code. Create. Iterate.`**
 
 </div>
-
