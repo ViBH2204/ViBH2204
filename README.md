@@ -113,7 +113,7 @@ A full-stack e-commerce application featuring product management, payment integr
 - Cloudinary-based image management.
 
 **Tech:** React · Node.js · Express.js · MongoDB · Razorpay · Cloudinary
-
+<!--
 ---
 
 ### 04. Crypto Analytics Dashboard
@@ -139,7 +139,7 @@ A cricket analytics project focused on exploring IPL match data, team performanc
 - Interactive Power BI visualizations.
 
 **Tech:** Python · Power BI · DAX · Data Cleaning · Data Visualization
-
+-->
 ---
 
 ## `> github_activity`
