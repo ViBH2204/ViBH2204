@@ -39,7 +39,7 @@ $ current_focus
 Building AI-powered applications and scalable backend systems
 
 $ interests
-Generative AI, Software Engineering, Databases, Data Analytics
+Generative AI, Software Engineering, Data Science
 
 $ philosophy
 Build useful products. Write clean code. Keep learning.
